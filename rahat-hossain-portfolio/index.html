@@ -112,6 +112,21 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:600;margin:10px 0 12px}
 .work .meta{padding:14px 16px}
 .work h3{font-size:17.5px;font-family:Manrope,sans-serif;font-weight:800}
 .work .meta p{color:var(--muted);font-size:13px;margin-top:2px}
+.work{position:relative}
+.tagpill{position:absolute;top:44px;right:10px;z-index:2;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:rgba(16,16,13,.82);color:#f3ecd9;border:1px solid rgba(255,255,255,.35)}
+.livecard{display:grid;grid-template-columns:1.15fr .85fr;gap:0;background:var(--dark);color:var(--darkink);border:1px solid var(--gold2);border-radius:20px;overflow:hidden;margin-bottom:26px;box-shadow:var(--shadow)}
+.livebody{padding:30px}
+.livebadge{display:inline-flex;align-items:center;gap:7px;background:#1d3a24;color:#b9e7c3;border:1px solid #3f7a4d;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.livebadge i{width:8px;height:8px;border-radius:50%;background:#4ade80;display:block}
+.livebody h3{font-size:clamp(26px,3.4vw,36px);margin:14px 0 8px;color:var(--darkink)}
+.livebody p{color:#c9c0a4;max-width:36em}
+.livebody .tags span{border-color:rgba(201,162,75,.5);color:#e9d9ae}
+.livevisual{background:linear-gradient(150deg,#17352e,#0d1f1a 65%,#141410);display:flex;flex-direction:column;justify-content:flex-end;padding:26px;min-height:240px}
+.livevisual .mono{font-family:"Playfair Display",serif;font-size:64px;line-height:1;color:#e9d9ae}
+.livevisual .url{font-weight:800;color:var(--gold2);margin-top:10px}
+.livevisual small{color:#c9c0a4}
+.legalnote{margin-top:20px;font-size:12.5px;color:var(--muted);max-width:62em}
+@media (max-width:700px){.livecard{grid-template-columns:1fr}.livebody{padding:22px}}
 /* Design samples */
 .designhero{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-bottom:28px}
 .designhero img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover;width:100%}
@@ -220,7 +235,7 @@ footer a{font-weight:800;color:var(--gold);text-decoration:none;padding:8px 0;di
       <a class="cta ghost" href="#work" data-i18n="ctaWork">See my work</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>20+</b><span data-i18n="st1">Salon websites built</span></div>
+      <div class="stat"><b>1 + 20</b><span data-i18n="st1">Live site + demo concepts</span></div>
       <div class="stat"><b>5.0</b><span data-i18n="st2">Fiverr rating</span></div>
       <div class="stat"><b>48</b><span data-i18n="st3">Client reviews</span></div>
       <div class="stat"><b>4+</b><span data-i18n="st4">Years of design</span></div>
@@ -243,10 +258,25 @@ footer a{font-weight:800;color:var(--gold);text-decoration:none;padding:8px 0;di
 
 <section id="work" class="alt"><div class="wrap">
   <div class="head"><p class="kicker" data-i18n="workK">Websites &amp; web apps</p>
-    <h2 data-i18n="workT">20 websites for Rome's hair &amp; beauty salons</h2>
-    <p class="sub" data-i18n="workS">A full series of professional salon websites built for businesses in Rome's EUR district — each with services, online booking flow, contact and maps, fully responsive on phone, tablet and desktop.</p></div>
+    <h2 data-i18n="workT">One live website, plus 20 demo concepts</h2>
+    <p class="sub" data-i18n="workS">SaiFan Auto Lavaggio (saifan.it) is live and in use in Rome. The salon websites below it are demo concepts I designed to show what a premium site can look like for a local business — each with services, booking flow, contact and maps, fully responsive.</p></div>
+  <article class="livecard">
+    <div class="livebody">
+      <span class="livebadge"><i></i><span data-i18n="liveBadge">Live website</span></span>
+      <h3>SaiFan Auto Lavaggio</h3>
+      <p data-i18n="liveDesc">A live hand car-wash website in Rome — services and prices, steam interior sanitisation, headlight regeneration, carpet wash and pickup &amp; delivery, with tap-to-call and directions.</p>
+      <div class="tags"><span>saifan.it</span><span data-i18n="liveTag1">Rome, Italy</span><span data-i18n="liveTag2">Services &amp; prices</span><span data-i18n="liveTag3">Call &amp; directions</span></div>
+      <p style="margin-top:22px"><a class="cta gold" href="https://saifan.it" target="_blank" rel="noopener" data-i18n="liveCta">Visit saifan.it ↗</a></p>
+    </div>
+    <div class="livevisual" aria-hidden="true">
+      <div class="mono">SF</div>
+      <div class="url">saifan.it</div>
+      <small data-i18n="liveSmall">Hand car wash · Viale di Tor Marancia, Rome</small>
+    </div>
+  </article>
   <div class="filters" id="filters"></div>
   <div class="grid" id="workGrid"></div>
+  <p class="legalnote" data-i18n="legalNote">Demo note: the salon designs above are concept demos created for portfolio illustration only. They are not the businesses' official websites and imply no affiliation or endorsement; all business names and trademarks belong to their respective owners. SaiFan Auto Lavaggio (saifan.it) is shown as a live website.</p>
 </div></section>
 
 <section id="design"><div class="wrap">
@@ -276,7 +306,7 @@ footer a{font-weight:800;color:var(--gold);text-decoration:none;padding:8px 0;di
   <div class="proofgrid">
     <div><b>5.0 ★</b><span data-i18n="pf1">Average client rating</span></div>
     <div><b>48</b><span data-i18n="pf2">Reviews from real buyers</span></div>
-    <div><b>20+</b><span data-i18n="pf3">Websites delivered</span></div>
+    <div><b>1 + 20</b><span data-i18n="pf3">Live site + demo concepts</span></div>
   </div>
   <a class="cta gold" href="https://www.fiverr.com/rahat54" target="_blank" rel="noopener" data-i18n="proofCta">View my Fiverr profile →</a>
 </div></div></section>
@@ -323,7 +353,7 @@ var T={
 en:{role:"Web Developer · Graphic Designer",navServices:"Services",navWork:"Websites",navDesign:"Design",navWhy:"Why me",navFaq:"FAQ",order:"Order on Fiverr",
 badge:"5.0 rated on Fiverr · 48 reviews",heroTitle:"Websites & brands that make clients <em>choose you.</em>",
 heroSub:"I'm Rahat Hossain, a creative graphic designer and AI-powered web developer. I build premium, mobile-first websites and brand identities for salons, studios and small businesses — designed to turn visitors into bookings and orders.",
-ctaStart:"Start your project →",ctaWork:"See my work",st1:"Salon websites built",st2:"Fiverr rating",st3:"Client reviews",st4:"Years of design",
+ctaStart:"Start your project →",ctaWork:"See my work",st1:"Live site + demo concepts",st2:"Fiverr rating",st3:"Client reviews",st4:"Years of design",
 floatT:"One designer, end to end",floatS:"Logo → website → print, in one place",
 strip:["Websites","Logo Design","Business Cards","Flyers & Brochures","Vector Tracing","T-Shirt Design","Book Covers","Packaging"],
 svcK:"Services",svcT:"Everything your business needs to look premium",svcS:"Order one piece or a complete package — your website, logo and print materials designed together, so everything matches perfectly.",
@@ -333,8 +363,8 @@ svc:[["web","Websites & Web Apps","Fast, mobile-first websites with booking, ser
 ["flyer","Flyers & Brochures","Eye-catching flyers, brochures and posters that sell your offers at a glance.",["Flyer","Brochure","Poster"]],
 ["vector","Vector Tracing","Your raster logo or artwork redrawn as clean, scalable vector — perfect for print at any size.",["AI / EPS / SVG","Clean paths","Any size"]],
 ["pack","Covers, T-Shirts & Packaging","Book covers, T-shirt graphics and packaging design that stand out on the shelf and online.",["Book cover","T-shirt","Packaging"]]],
-workK:"Websites & web apps",workT:"20 websites for Rome's hair & beauty salons",workS:"A full series of professional salon websites built for businesses in Rome's EUR district — each with services, online booking flow, contact and maps, fully responsive on phone, tablet and desktop.",
-filters:{all:"All",hair:"Hair",beauty:"Beauty",nails:"Nails"},workMeta:"Website · Rome EUR",workTag:"Services · Booking · Maps",
+workK:"Websites & web apps",workT:"One live website, plus 20 demo concepts",workS:"SaiFan Auto Lavaggio (saifan.it) is live and in use in Rome. The salon websites below it are demo concepts I designed to show what a premium site can look like for a local business — each with services, booking flow, contact and maps, fully responsive.",
+filters:{all:"All",hair:"Hair",beauty:"Beauty",nails:"Nails"},workMeta:"Demo concept · Rome EUR",workTag:"Services · Booking · Maps",demo:"Demo",liveBadge:"Live website",liveDesc:"A live hand car-wash website in Rome — services and prices, steam interior sanitisation, headlight regeneration, carpet wash and pickup & delivery, with tap-to-call and directions.",liveTag1:"Rome, Italy",liveTag2:"Services & prices",liveTag3:"Call & directions",liveCta:"Visit saifan.it ↗",liveSmall:"Hand car wash · Viale di Tor Marancia, Rome",legalNote:"Demo note: the salon designs above are concept demos created for portfolio illustration only. They are not the businesses' official websites and imply no affiliation or endorsement; all business names and trademarks belong to their respective owners. SaiFan Auto Lavaggio (saifan.it) is shown as a live website.",
 desK:"Graphic design",desT:"Sample work",desS:"Concept pieces showing the style and quality of my graphic design: logos, business cards, flyers and covers, crafted in Adobe Photoshop and Illustrator with print-ready files.",
 tagPrint:"Print-ready files",tagSource:"Source files included",sample:"Sample",
 sampleCats:["Logo design","Logo design","Business card","Business card","Flyer design","Poster / cover"],
@@ -346,7 +376,7 @@ why:[["Design-first","Most developers make it work; I make it beautiful too — 
 procT:"How we work together",
 steps:[["1 · Message me","Tell me about your business and goals on Fiverr."],["2 · Get a plan","I reply with ideas, a fixed price and delivery date."],["3 · Design & build","You review drafts and request revisions as we go."],["4 · Launch","Final files and website delivered, ready to grow."]],
 proofK:"Social proof",proofT:"Rated 5.0 by clients on Fiverr",proofS:"Every order is protected by Fiverr's platform — secure payment, clear delivery and revisions until you're happy. Check the rating yourself on my profile.",
-pf1:"Average client rating",pf2:"Reviews from real buyers",pf3:"Websites delivered",proofCta:"View my Fiverr profile →",
+pf1:"Average client rating",pf2:"Reviews from real buyers",pf3:"Live site + demo concepts",proofCta:"View my Fiverr profile →",
 faqT:"Questions, answered",
 faq:[["What do you need from me to start?","Just your business name, services, and any photos or logo you already have. If you don't have a logo, I can design one first."],
 ["Will my website work on phones?","Yes — every site is fully responsive and tested on phone, tablet and desktop before delivery."],
@@ -357,7 +387,7 @@ finalT:"Ready to look <em>premium?</em>",finalS:"Tell me about your business on 
 it:{role:"Web Developer · Graphic Designer",navServices:"Servizi",navWork:"Siti web",navDesign:"Design",navWhy:"Perché io",navFaq:"FAQ",order:"Ordina su Fiverr",
 badge:"Valutazione 5.0 su Fiverr · 48 recensioni",heroTitle:"Siti web e marchi che fanno <em>scegliere te.</em>",
 heroSub:"Sono Rahat Hossain, graphic designer creativo e web developer potenziato dall'AI. Creo siti web premium, ottimizzati per mobile, e identità di marca per saloni, studi e piccole imprese — pensati per trasformare i visitatori in prenotazioni e ordini.",
-ctaStart:"Inizia il tuo progetto →",ctaWork:"Guarda i lavori",st1:"Siti per saloni creati",st2:"Valutazione Fiverr",st3:"Recensioni clienti",st4:"Anni di design",
+ctaStart:"Inizia il tuo progetto →",ctaWork:"Guarda i lavori",st1:"Sito live + concept demo",st2:"Valutazione Fiverr",st3:"Recensioni clienti",st4:"Anni di design",
 floatT:"Un unico designer, dall'inizio alla fine",floatS:"Logo → sito web → stampa, in un unico posto",
 strip:["Siti Web","Logo Design","Biglietti da Visita","Volantini e Brochure","Vettorializzazione","Design T-Shirt","Copertine Libri","Packaging"],
 svcK:"Servizi",svcT:"Tutto ciò che serve alla tua attività per sembrare premium",svcS:"Ordina un singolo lavoro o un pacchetto completo — sito web, logo e materiali stampati progettati insieme, in perfetta armonia.",
@@ -367,8 +397,8 @@ svc:[["web","Siti Web e Web App","Siti veloci e mobile-first con prenotazioni, s
 ["flyer","Volantini e Brochure","Volantini, brochure e poster accattivanti che vendono le tue offerte a colpo d'occhio.",["Volantino","Brochure","Poster"]],
 ["vector","Vettorializzazione","Il tuo logo o grafica ridisegnati come vettoriale pulito e scalabile — perfetto per la stampa in ogni formato.",["AI / EPS / SVG","Tracciati puliti","Ogni formato"]],
 ["pack","Copertine, T-Shirt e Packaging","Copertine di libri, grafiche per T-shirt e packaging che si distinguono sullo scaffale e online.",["Copertina libro","T-shirt","Packaging"]]],
-workK:"Siti web e web app",workT:"20 siti web per saloni di Roma",workS:"Una serie completa di siti professionali per attività del quartiere EUR di Roma — ognuno con servizi, prenotazione online, contatti e mappe, completamente responsive su telefono, tablet e desktop.",
-filters:{all:"Tutti",hair:"Capelli",beauty:"Beauty",nails:"Unghie"},workMeta:"Sito web · Roma EUR",workTag:"Servizi · Prenotazioni · Mappe",
+workK:"Siti web e web app",workT:"Un sito live, più 20 concept demo",workS:"SaiFan Auto Lavaggio (saifan.it) è online e in uso a Roma. I siti per saloni qui sotto sono concept demo che ho progettato per mostrare come può apparire un sito premium per un'attività locale — ognuno con servizi, prenotazioni, contatti e mappe, completamente responsive.",
+filters:{all:"Tutti",hair:"Capelli",beauty:"Beauty",nails:"Unghie"},workMeta:"Concept demo · Roma EUR",workTag:"Servizi · Prenotazioni · Mappe",demo:"Demo",liveBadge:"Sito live",liveDesc:"Un sito live per un autolavaggio a mano a Roma — servizi e prezzi, igienizzazione interni a vapore, rigenerazione fari, lavaggio tappeti e ritiro e consegna, con chiamata e indicazioni.",liveTag1:"Roma, Italia",liveTag2:"Servizi e prezzi",liveTag3:"Chiama e indicazioni",liveCta:"Visita saifan.it ↗",liveSmall:"Autolavaggio a mano · Viale di Tor Marancia, Roma",legalNote:"Nota demo: i design per saloni qui sopra sono concept demo creati solo a scopo illustrativo per il portfolio. Non sono i siti ufficiali delle attività e non implicano affiliazione o approvazione; nomi e marchi appartengono ai rispettivi proprietari. SaiFan Auto Lavaggio (saifan.it) è mostrato come sito live.",
 desK:"Graphic design",desT:"Lavori di esempio",desS:"Lavori concept che mostrano stile e qualità del mio graphic design: loghi, biglietti da visita, volantini e copertine, realizzati in Adobe Photoshop e Illustrator con file pronti per la stampa.",
 tagPrint:"File pronti per stampa",tagSource:"File sorgente inclusi",sample:"Esempio",
 sampleCats:["Logo design","Logo design","Biglietto da visita","Biglietto da visita","Volantino","Poster / copertina"],
@@ -380,7 +410,7 @@ why:[["Prima il design","Molti sviluppatori lo fanno funzionare; io lo rendo anc
 procT:"Come lavoriamo insieme",
 steps:[["1 · Scrivimi","Raccontami la tua attività e i tuoi obiettivi su Fiverr."],["2 · Ricevi un piano","Rispondo con idee, prezzo fisso e data di consegna."],["3 · Design e sviluppo","Revisioni le bozze e chiedi modifiche durante il lavoro."],["4 · Lancio","File finali e sito consegnati, pronti a crescere."]],
 proofK:"Prova sociale",proofT:"Valutato 5.0 dai clienti su Fiverr",proofS:"Ogni ordine è protetto dalla piattaforma Fiverr — pagamento sicuro, consegna chiara e revisioni finché non sei soddisfatto. Verifica tu stesso la valutazione sul mio profilo.",
-pf1:"Valutazione media clienti",pf2:"Recensioni di acquirenti reali",pf3:"Siti web consegnati",proofCta:"Vedi il mio profilo Fiverr →",
+pf1:"Valutazione media clienti",pf2:"Recensioni di acquirenti reali",pf3:"Sito live + concept demo",proofCta:"Vedi il mio profilo Fiverr →",
 faqT:"Domande e risposte",
 faq:[["Cosa ti serve da me per iniziare?","Solo il nome della tua attività, i servizi e le foto o il logo che hai già. Se non hai un logo, posso progettarlo prima."],
 ["Il mio sito funzionerà sul telefono?","Sì — ogni sito è completamente responsive e testato su telefono, tablet e desktop prima della consegna."],
@@ -391,7 +421,7 @@ finalT:"Pronto a sembrare <em>premium?</em>",finalS:"Raccontami la tua attività
 pt:{role:"Web Developer · Designer Gráfico",navServices:"Serviços",navWork:"Sites",navDesign:"Design",navWhy:"Por que eu",navFaq:"FAQ",order:"Encomendar no Fiverr",
 badge:"Avaliação 5.0 no Fiverr · 48 avaliações",heroTitle:"Sites e marcas que fazem os clientes <em>escolher você.</em>",
 heroSub:"Sou Rahat Hossain, designer gráfico criativo e desenvolvedor web com IA. Crio sites premium, otimizados para celular, e identidades de marca para salões, estúdios e pequenas empresas — feitos para transformar visitantes em reservas e pedidos.",
-ctaStart:"Comece seu projeto →",ctaWork:"Ver meus trabalhos",st1:"Sites de salões criados",st2:"Avaliação no Fiverr",st3:"Avaliações de clientes",st4:"Anos de design",
+ctaStart:"Comece seu projeto →",ctaWork:"Ver meus trabalhos",st1:"Site ao vivo + conceitos demo",st2:"Avaliação no Fiverr",st3:"Avaliações de clientes",st4:"Anos de design",
 floatT:"Um só designer, do início ao fim",floatS:"Logo → site → impressão, num só lugar",
 strip:["Sites","Design de Logo","Cartões de Visita","Folhetos e Brochuras","Vetorização","Design de T-Shirt","Capas de Livros","Embalagens"],
 svcK:"Serviços",svcT:"Tudo o que o seu negócio precisa para parecer premium",svcS:"Encomende uma peça ou um pacote completo — site, logo e materiais impressos desenhados juntos, em perfeita harmonia.",
@@ -401,8 +431,8 @@ svc:[["web","Sites e Web Apps","Sites rápidos e mobile-first com reservas, serv
 ["flyer","Folhetos e Brochuras","Folhetos, brochuras e cartazes chamativos que vendem as suas ofertas num relance.",["Folheto","Brochura","Cartaz"]],
 ["vector","Vetorização","O seu logo ou arte redesenhado como vetor limpo e escalável — perfeito para imprimir em qualquer tamanho.",["AI / EPS / SVG","Traços limpos","Qualquer tamanho"]],
 ["pack","Capas, T-Shirts e Embalagens","Capas de livros, artes para T-shirt e embalagens que se destacam na prateleira e online.",["Capa de livro","T-shirt","Embalagem"]]],
-workK:"Sites e web apps",workT:"20 sites para salões de Roma",workS:"Uma série completa de sites profissionais para negócios do bairro EUR de Roma — cada um com serviços, reservas online, contactos e mapas, totalmente responsivo em celular, tablet e desktop.",
-filters:{all:"Todos",hair:"Cabelo",beauty:"Beleza",nails:"Unhas"},workMeta:"Site · Roma EUR",workTag:"Serviços · Reservas · Mapas",
+workK:"Sites e web apps",workT:"Um site ao vivo, mais 20 conceitos demo",workS:"SaiFan Auto Lavaggio (saifan.it) está online e em uso em Roma. Os sites de salões abaixo são conceitos demo que desenhei para mostrar como um site premium pode ser para um negócio local — cada um com serviços, reservas, contactos e mapas, totalmente responsivo.",
+filters:{all:"Todos",hair:"Cabelo",beauty:"Beleza",nails:"Unhas"},workMeta:"Conceito demo · Roma EUR",workTag:"Serviços · Reservas · Mapas",demo:"Demo",liveBadge:"Site ao vivo",liveDesc:"Um site ao vivo de lavagem de carros à mão em Roma — serviços e preços, higienização interior a vapor, regeneração de faróis, lavagem de tapetes e recolha e entrega, com chamada e direções.",liveTag1:"Roma, Itália",liveTag2:"Serviços e preços",liveTag3:"Ligar e direções",liveCta:"Visitar saifan.it ↗",liveSmall:"Lavagem à mão · Viale di Tor Marancia, Roma",legalNote:"Nota demo: os designs de salões acima são conceitos demo criados apenas para ilustração do portfólio. Não são os sites oficiais dos negócios e não implicam afiliação ou endosso; nomes e marcas pertencem aos respetivos proprietários. SaiFan Auto Lavaggio (saifan.it) é mostrado como site ao vivo.",
 desK:"Design gráfico",desT:"Trabalhos de exemplo",desS:"Peças conceito que mostram o estilo e a qualidade do meu design gráfico: logos, cartões de visita, folhetos e capas, feitos no Adobe Photoshop e Illustrator com arquivos prontos para imprimir.",
 tagPrint:"Arquivos p/ impressão",tagSource:"Arquivos fonte incluídos",sample:"Exemplo",
 sampleCats:["Design de logo","Design de logo","Cartão de visita","Cartão de visita","Folheto","Cartaz / capa"],
@@ -414,7 +444,7 @@ why:[["Design em primeiro lugar","Muitos desenvolvedores fazem funcionar; eu tam
 procT:"Como trabalhamos juntos",
 steps:[["1 · Fale comigo","Conte-me sobre o seu negócio e objetivos no Fiverr."],["2 · Receba um plano","Respondo com ideias, preço fixo e data de entrega."],["3 · Design e construção","Você revê os rascunhos e pede ajustes durante o processo."],["4 · Lançamento","Arquivos finais e site entregues, prontos para crescer."]],
 proofK:"Prova social",proofT:"Avaliação 5.0 de clientes no Fiverr",proofS:"Cada pedido é protegido pela plataforma Fiverr — pagamento seguro, entrega clara e revisões até você ficar satisfeito. Confira a avaliação no meu perfil.",
-pf1:"Avaliação média dos clientes",pf2:"Avaliações de compradores reais",pf3:"Sites entregues",proofCta:"Ver meu perfil no Fiverr →",
+pf1:"Avaliação média dos clientes",pf2:"Avaliações de compradores reais",pf3:"Site ao vivo + conceitos demo",proofCta:"Ver meu perfil no Fiverr →",
 faqT:"Perguntas respondidas",
 faq:[["O que você precisa de mim para começar?","Apenas o nome do negócio, os serviços e fotos ou logo que já tenha. Se não tiver logo, posso criar um primeiro."],
 ["Meu site vai funcionar no celular?","Sim — todos os sites são totalmente responsivos e testados em celular, tablet e desktop antes da entrega."],
@@ -425,7 +455,7 @@ finalT:"Pronto para parecer <em>premium?</em>",finalS:"Conte-me sobre o seu neg�
 hr:{role:"Web Developer · Grafički dizajner",navServices:"Usluge",navWork:"Web stranice",navDesign:"Dizajn",navWhy:"Zašto ja",navFaq:"FAQ",order:"Naruči na Fiverru",
 badge:"Ocjena 5.0 na Fiverru · 48 recenzija",heroTitle:"Web stranice i brendovi zbog kojih klijenti <em>biraju vas.</em>",
 heroSub:"Ja sam Rahat Hossain, kreativni grafički dizajner i AI web developer. Gradim premium web stranice prilagođene mobitelima i identitete brenda za salone, studije i male tvrtke — dizajnirane da posjetitelje pretvore u rezervacije i narudžbe.",
-ctaStart:"Započni svoj projekt →",ctaWork:"Pogledaj radove",st1:"Izrađenih stranica salona",st2:"Fiverr ocjena",st3:"Recenzija klijenata",st4:"Godina dizajna",
+ctaStart:"Započni svoj projekt →",ctaWork:"Pogledaj radove",st1:"Live stranica + demo koncepti",st2:"Fiverr ocjena",st3:"Recenzija klijenata",st4:"Godina dizajna",
 floatT:"Jedan dizajner, od početka do kraja",floatS:"Logo → web stranica → tisak, na jednom mjestu",
 strip:["Web stranice","Dizajn logotipa","Posjetnice","Letci i brošure","Vektorizacija","Dizajn majica","Naslovnice knjiga","Ambalaža"],
 svcK:"Usluge",svcT:"Sve što vašoj tvrtki treba da izgleda premium",svcS:"Naručite jedan rad ili kompletan paket — web stranica, logo i tiskani materijali dizajnirani zajedno, u savršenom skladu.",
@@ -435,8 +465,8 @@ svc:[["web","Web stranice i web aplikacije","Brze stranice prilagođene mobiteli
 ["flyer","Letci i brošure","Upečatljivi letci, brošure i plakati koji prodaju vaše ponude na prvi pogled.",["Letak","Brošura","Plakat"]],
 ["vector","Vektorizacija","Vaš logo ili grafika precrtani kao čist, skalabilan vektor — savršeno za tisak u svakoj veličini.",["AI / EPS / SVG","Čiste linije","Svaka veličina"]],
 ["pack","Naslovnice, majice i ambalaža","Naslovnice knjiga, grafike za majice i ambalaža koji se ističu na polici i online.",["Naslovnica knjige","Majica","Ambalaža"]]],
-workK:"Web stranice i aplikacije",workT:"20 web stranica za rimske salone",workS:"Kompletna serija profesionalnih stranica za tvrtke u rimskoj četvrti EUR — svaka s uslugama, online rezervacijom, kontaktom i kartama, potpuno responzivna na mobitelu, tabletu i računalu.",
-filters:{all:"Sve",hair:"Kosa",beauty:"Ljepota",nails:"Nokti"},workMeta:"Web stranica · Rim EUR",workTag:"Usluge · Rezervacije · Karte",
+workK:"Web stranice i aplikacije",workT:"Jedna live stranica, plus 20 demo koncepata",workS:"SaiFan Auto Lavaggio (saifan.it) je online i u upotrebi u Rimu. Stranice salona ispod su demo koncepti koje sam dizajnirao da pokažem kako premium stranica može izgledati za lokalnu tvrtku — svaka s uslugama, rezervacijama, kontaktom i kartama, potpuno responzivna.",
+filters:{all:"Sve",hair:"Kosa",beauty:"Ljepota",nails:"Nokti"},workMeta:"Demo koncept · Rim EUR",workTag:"Usluge · Rezervacije · Karte",demo:"Demo",liveBadge:"Live web stranica",liveDesc:"Live web stranica ručnog pranja automobila u Rimu — usluge i cijene, parna dezinfekcija interijera, regeneracija farova, pranje tepiha te preuzimanje i dostava, s pozivom i uputama.",liveTag1:"Rim, Italija",liveTag2:"Usluge i cijene",liveTag3:"Poziv i upute",liveCta:"Posjeti saifan.it ↗",liveSmall:"Ručno pranje · Viale di Tor Marancia, Rim",legalNote:"Napomena o demou: dizajni salona iznad su demo koncepti izrađeni samo za ilustraciju portfelja. Nisu službene stranice tih tvrtki i ne podrazumijevaju povezanost ili odobrenje; nazivi i žigovi pripadaju svojim vlasnicima. SaiFan Auto Lavaggio (saifan.it) prikazan je kao live web stranica.",
 desK:"Grafički dizajn",desT:"Primjeri radova",desS:"Konceptualni radovi koji pokazuju stil i kvalitetu mog grafičkog dizajna: logotipi, posjetnice, letci i naslovnice, izrađeni u Adobe Photoshopu i Illustratoru s datotekama spremnima za tisak.",
 tagPrint:"Datoteke za tisak",tagSource:"Izvorne datoteke uključene",sample:"Primjer",
 sampleCats:["Dizajn logotipa","Dizajn logotipa","Posjetnica","Posjetnica","Letak","Plakat / naslovnica"],
@@ -448,7 +478,7 @@ why:[["Dizajn na prvom mjestu","Mnogi developeri učine da radi; ja učinim i da
 procT:"Kako radimo zajedno",
 steps:[["1 · Pišite mi","Recite mi o svojoj tvrtki i ciljevima na Fiverru."],["2 · Dobijte plan","Odgovaram s idejama, fiksnom cijenom i rokom isporuke."],["3 · Dizajn i izrada","Pregledavate nacrte i tražite izmjene tijekom rada."],["4 · Lansiranje","Konačne datoteke i stranica isporučeni, spremni za rast."]],
 proofK:"Društveni dokaz",proofT:"Klijenti me ocjenjuju 5.0 na Fiverru",proofS:"Svaka narudžba zaštićena je Fiverr platformom — sigurno plaćanje, jasna isporuka i revizije dok niste zadovoljni. Provjerite ocjenu na mom profilu.",
-pf1:"Prosječna ocjena klijenata",pf2:"Recenzija stvarnih kupaca",pf3:"Isporučenih web stranica",proofCta:"Pogledaj moj Fiverr profil →",
+pf1:"Prosječna ocjena klijenata",pf2:"Recenzija stvarnih kupaca",pf3:"Live stranica + demo koncepti",proofCta:"Pogledaj moj Fiverr profil →",
 faqT:"Pitanja i odgovori",
 faq:[["Što trebate od mene za početak?","Samo naziv tvrtke, usluge i fotografije ili logo koji već imate. Ako nemate logo, mogu ga prvo dizajnirati."],
 ["Hoće li moja stranica raditi na mobitelu?","Da — svaka stranica je potpuno responzivna i testirana na mobitelu, tabletu i računalu prije isporuke."],
@@ -483,7 +513,7 @@ function render(){
     return '<button data-f="'+k+'" class="'+(k===curFilter?"on":"")+'">'+t.filters[k]+"</button>";}).join("");
   document.querySelectorAll("#filters button").forEach(function(b){b.onclick=function(){curFilter=b.getAttribute("data-f");render();};});
   document.getElementById("workGrid").innerHTML=works.filter(function(w){return curFilter==="all"||w[1]===curFilter;}).map(function(w){
-    return '<article class="work"><div class="browser"><i></i><i></i><i></i><em>'+w[0]+" — "+t.workMeta+'</em></div>'+
+    return '<article class="work"><span class="tagpill">'+t.demo+'</span><div class="browser"><i></i><i></i><i></i><em>'+w[0]+" — "+t.workMeta+'</em></div>'+
     '<div class="thumb" style="background:linear-gradient(150deg,'+w[2]+')"><div class="mono">'+initials(w[0])+'</div><div class="lines"><i style="width:62%"></i><i style="width:42%"></i></div></div>'+
     '<div class="meta"><h3>'+w[0]+'</h3><p>'+t.filters[w[1]]+" · "+t.workTag+"</p></div></article>";}).join("");
   document.getElementById("sampleGrid").innerHTML=sampleArt.map(function(a,i){
